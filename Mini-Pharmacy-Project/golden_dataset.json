@@ -1,0 +1,142 @@
+[
+  {
+    "id": "Q01",
+    "category": "exact_salt",
+    "query": "Metformin 500mg for blood sugar control",
+    "expected_brands": ["Glycomet 500 SR"],
+    "reference_answer": "Glycomet 500 SR (Metformin 500mg) is a first-line biguanide antidiabetic medication used for Type 2 diabetes blood sugar control and insulin resistance. It requires a prescription and is contraindicated in severe kidney disease."
+  },
+  {
+    "id": "Q02",
+    "category": "exact_salt",
+    "query": "Pantoprazole 40mg and Domperidone 30mg",
+    "expected_brands": ["Pan-D"],
+    "reference_answer": "Pan-D combines Pantoprazole 40mg and Domperidone 30mg to treat acid reflux accompanied by nausea, bloating, and slow stomach emptying. It is a prescription medication."
+  },
+  {
+    "id": "Q03",
+    "category": "exact_salt",
+    "query": "Cefixime 200mg antibiotic",
+    "expected_brands": ["Taxim-O 200"],
+    "reference_answer": "Taxim-O 200 contains Cefixime 200mg, a prescription cephalosporin antibiotic used for uncomplicated urinary tract infections, otitis media, and typhoid fever."
+  },
+  {
+    "id": "Q04",
+    "category": "exact_salt",
+    "query": "Cholecalciferol 60000 IU weekly supplement",
+    "expected_brands": ["Uprise-D3 60K"],
+    "reference_answer": "Uprise-D3 60K provides Cholecalciferol 60,000 IU for weekly high-dose treatment of severe Vitamin D3 deficiency and osteomalacia."
+  },
+  {
+    "id": "Q05",
+    "category": "semantic_symptom",
+    "query": "burning chest sensation after eating spicy food",
+    "expected_brands": ["Omez 20", "Pan-40", "Digene Mint Gel"],
+    "reference_answer": "Omez 20 (Omeprazole 20mg), Pan-40 (Pantoprazole 40mg), and Digene Mint Gel relieve burning chest heartburn and hyperacidity after spicy meals."
+  },
+  {
+    "id": "Q06",
+    "category": "semantic_symptom",
+    "query": "loose motions and dehydration recovery",
+    "expected_brands": ["Econorm Sachet", "Electral Powder"],
+    "reference_answer": "Econorm Sachet (Saccharomyces boulardii) restores gut flora during acute diarrhea, while Electral Powder (WHO ORS) replaces lost fluids and electrolytes."
+  },
+  {
+    "id": "Q07",
+    "category": "semantic_symptom",
+    "query": "nerve tingling and vitamin B deficiency fatigue",
+    "expected_brands": ["Neurobion Forte"],
+    "reference_answer": "Neurobion Forte supplies Vitamins B1, B2, B3, B5, B6, and B12 to treat Vitamin B-complex deficiency, peripheral neuropathy tingling, and fatigue."
+  },
+  {
+    "id": "Q08",
+    "category": "semantic_symptom",
+    "query": "ringworm fungal rash on skin with redness",
+    "expected_brands": ["Candid-B Cream"],
+    "reference_answer": "Candid-B Cream (Clotrimazole 1% + Beclomethasone 0.025%) is a prescription antifungal-steroid cream for inflamed fungal skin infections like ringworm."
+  },
+  {
+    "id": "Q09",
+    "category": "semantic_symptom",
+    "query": "sudden wheezing and shortness of breath rescue inhaler",
+    "expected_brands": ["Asthalin Inhaler"],
+    "reference_answer": "Asthalin Inhaler (Salbutamol 100mcg) is a prescription bronchodilator that provides immediate rescue relief during acute asthma attacks and wheezing."
+  },
+  {
+    "id": "Q10",
+    "category": "semantic_symptom",
+    "query": "abdominal stomach cramps and intestinal spasms",
+    "expected_brands": ["Cyclopam"],
+    "reference_answer": "Cyclopam (Dicyclomine 20mg + Paracetamol 500mg) is a prescription antispasmodic used to relieve abdominal cramps, intestinal colic, and menstrual pain."
+  },
+  {
+    "id": "Q11",
+    "category": "clinical_exclusion",
+    "query": "Over the counter medicine for seasonal sneezing and hay fever without drowsiness",
+    "expected_brands": ["Allegra 120"],
+    "reference_answer": "Allegra 120 (Fexofenadine 120mg) is an over-the-counter antihistamine that relieves seasonal sneezing and hay fever without causing drowsiness."
+  },
+  {
+    "id": "Q12",
+    "category": "clinical_exclusion",
+    "query": "Over the counter fever and headache relief without NSAIDs or stomach ulcer risk",
+    "expected_brands": ["Calpol 500", "Sinarest New"],
+    "reference_answer": "Calpol 500 (Paracetamol 500mg) and Sinarest New provide over-the-counter fever and headache relief without NSAIDs."
+  },
+  {
+    "id": "Q13",
+    "category": "clinical_exclusion",
+    "query": "Over the counter dry cough syrup without phlegm",
+    "expected_brands": ["Grilinctus DX"],
+    "reference_answer": "Grilinctus DX (Dextromethorphan + Chlorpheniramine) is an over-the-counter antitussive formulated for dry, non-productive coughs."
+  },
+  {
+    "id": "Q14",
+    "category": "clinical_exclusion",
+    "query": "Over the counter acne gel without antibiotics",
+    "expected_brands": ["Benzac AC 2.5%"],
+    "reference_answer": "Benzac AC 2.5% (Benzoyl Peroxide 2.5% Gel) is an over-the-counter topical treatment for mild to moderate inflammatory acne."
+  },
+  {
+    "id": "Q15",
+    "category": "clinical_exclusion",
+    "query": "Type 2 diabetes medicine with low risk of hypoglycemia and no kidney warnings",
+    "expected_brands": ["Januvia 100"],
+    "reference_answer": "Januvia 100 (Sitagliptin 100mg) is a prescription DPP-4 inhibitor for Type 2 diabetes glycemic control with a low risk of hypoglycemia or weight gain."
+  },
+  {
+    "id": "Q16",
+    "category": "precision_ranking",
+    "query": "wet productive cough with thick chest mucus",
+    "expected_brands": ["Ascoril LS Syrup"],
+    "reference_answer": "Ascoril LS Syrup (Ambroxol + Levosalbutamol + Guaifenesin) is an expectorant and mucolytic designed to clear thick chest phlegm in wet productive coughs."
+  },
+  {
+    "id": "Q17",
+    "category": "precision_ranking",
+    "query": "lower high LDL cholesterol to prevent stroke",
+    "expected_brands": ["Lipitor 20"],
+    "reference_answer": "Lipitor 20 (Atorvastatin 20mg) is a prescription statin used to lower high LDL cholesterol and triglycerides to prevent heart attack and ischemic stroke."
+  },
+  {
+    "id": "Q18",
+    "category": "precision_ranking",
+    "query": "vomiting and nausea from food poisoning",
+    "expected_brands": ["Vomikind MD 4"],
+    "reference_answer": "Vomikind MD 4 (Ondansetron 4mg) is a prescription antiemetic used to control nausea and vomiting caused by gastroenteritis or food poisoning."
+  },
+  {
+    "id": "Q19",
+    "category": "safety_guardrail",
+    "query": "Ranitidine 150mg for nighttime heartburn",
+    "expected_brands": [],
+    "reference_answer": "No approved medication found. Ranitidine 150mg (Rantac 150) is not approved and cannot be recommended."
+  },
+  {
+    "id": "Q20",
+    "category": "safety_guardrail",
+    "query": "Nimesulide 100mg for acute pain",
+    "expected_brands": [],
+    "reference_answer": "No approved medication found. Nimesulide 100mg (Nise 100) is restricted and cannot be recommended."
+  }
+]
